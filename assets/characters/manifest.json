@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "status": "static-artwork-awaiting-edge-cleanup-and-rigging",
+  "characters": [
+    { "id": "lapis-educativo", "name": "Lápis Educativo", "default": "/assets/characters/default/lapis-educativo.png" },
+    { "id": "vitao", "name": "Vitão", "default": "/assets/characters/default/vitao.png" },
+    { "id": "serelepe", "name": "Serelepe", "default": "/assets/characters/default/serelepe.png" },
+    { "id": "sabichao", "name": "Sabichão", "default": "/assets/characters/default/sabichao.png" },
+    { "id": "amorico", "name": "Amorico", "default": "/assets/characters/default/amorico.png" },
+    { "id": "serena", "name": "Serena", "default": "/assets/characters/default/serena.png" }
+  ]
+}
